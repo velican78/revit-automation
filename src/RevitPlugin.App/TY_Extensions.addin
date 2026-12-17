@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>TY_Extensions</Name>
+    <Assembly>TY_Extensions\RevitPlugin.App.dll</Assembly>
+    <AddInId>6bf3397f-18e1-48fa-a566-9e7a0b965ed6</AddInId>
+    <FullClassName>RevitPlugin.App.App</FullClassName>
+    <VendorId>TYEXT</VendorId>
+    <VendorDescription>TY Extensions</VendorDescription>
+  </AddIn>
+</RevitAddIns>

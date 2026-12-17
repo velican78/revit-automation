@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>RevitPlugin.RebarLapSplice</RootNamespace>
+    <AssemblyName>RevitPlugin.RebarLapSplice</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RevitPlugin.Contracts\RevitPlugin.Contracts.csproj" />
+    <ProjectReference Include="..\RevitPlugin.GeometryCore\RevitPlugin.GeometryCore.csproj" />
+  </ItemGroup>
+</Project>
