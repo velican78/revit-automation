@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- net48 есть в Windows 10/11 «из коробки», поэтому установщик может сам поставить .NET 8 -->
+    <TargetFramework>net48</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>WebInstaller</RootNamespace>
+  </PropertyGroup>
+</Project>

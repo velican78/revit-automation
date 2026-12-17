@@ -1,0 +1,76 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{A3BCC9B1-AE35-4F30-861C-3966656763DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitPlugin.Contracts", "src\RevitPlugin.Contracts\RevitPlugin.Contracts.csproj", "{B0A799E4-EADF-4433-AC87-BCAD7786C366}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitPlugin.UI", "src\RevitPlugin.UI\RevitPlugin.UI.csproj", "{3DE04401-3880-4CFA-B7E7-EED2909E9BBC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitPlugin.App", "src\RevitPlugin.App\RevitPlugin.App.csproj", "{7374DD37-BCC4-4019-9E17-4D2C8D21D019}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitPlugin.RebarLapSplice", "src\RevitPlugin.RebarLapSplice\RevitPlugin.RebarLapSplice.csproj", "{7BD7C95A-3635-431F-9F19-1E0218D2FBB7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitPlugin.FrogChairs", "src\RevitPlugin.FrogChairs\RevitPlugin.FrogChairs.csproj", "{B3E92745-3355-4D18-8067-315718379469}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitPlugin.FrameWeaving", "src\RevitPlugin.FrameWeaving\RevitPlugin.FrameWeaving.csproj", "{DA5B3A11-1F65-4F06-8702-E6B14E70417C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitPlugin.GeometryCore", "src\RevitPlugin.GeometryCore\RevitPlugin.GeometryCore.csproj", "{D298A86F-7094-4097-9B41-CD70C05C2D4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitPlugin.BeamReinforcement", "src\RevitPlugin.BeamReinforcement\RevitPlugin.BeamReinforcement.csproj", "{826D05C8-4E89-4203-9EC5-47CEE281769B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0A799E4-EADF-4433-AC87-BCAD7786C366}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0A799E4-EADF-4433-AC87-BCAD7786C366}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0A799E4-EADF-4433-AC87-BCAD7786C366}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0A799E4-EADF-4433-AC87-BCAD7786C366}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3DE04401-3880-4CFA-B7E7-EED2909E9BBC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3DE04401-3880-4CFA-B7E7-EED2909E9BBC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3DE04401-3880-4CFA-B7E7-EED2909E9BBC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3DE04401-3880-4CFA-B7E7-EED2909E9BBC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7374DD37-BCC4-4019-9E17-4D2C8D21D019}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7374DD37-BCC4-4019-9E17-4D2C8D21D019}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7374DD37-BCC4-4019-9E17-4D2C8D21D019}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7374DD37-BCC4-4019-9E17-4D2C8D21D019}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7BD7C95A-3635-431F-9F19-1E0218D2FBB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BD7C95A-3635-431F-9F19-1E0218D2FBB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BD7C95A-3635-431F-9F19-1E0218D2FBB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BD7C95A-3635-431F-9F19-1E0218D2FBB7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3E92745-3355-4D18-8067-315718379469}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3E92745-3355-4D18-8067-315718379469}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3E92745-3355-4D18-8067-315718379469}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3E92745-3355-4D18-8067-315718379469}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA5B3A11-1F65-4F06-8702-E6B14E70417C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA5B3A11-1F65-4F06-8702-E6B14E70417C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA5B3A11-1F65-4F06-8702-E6B14E70417C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA5B3A11-1F65-4F06-8702-E6B14E70417C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D298A86F-7094-4097-9B41-CD70C05C2D4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D298A86F-7094-4097-9B41-CD70C05C2D4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D298A86F-7094-4097-9B41-CD70C05C2D4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D298A86F-7094-4097-9B41-CD70C05C2D4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{826D05C8-4E89-4203-9EC5-47CEE281769B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{826D05C8-4E89-4203-9EC5-47CEE281769B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{826D05C8-4E89-4203-9EC5-47CEE281769B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{826D05C8-4E89-4203-9EC5-47CEE281769B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B0A799E4-EADF-4433-AC87-BCAD7786C366} = {A3BCC9B1-AE35-4F30-861C-3966656763DF}
+		{3DE04401-3880-4CFA-B7E7-EED2909E9BBC} = {A3BCC9B1-AE35-4F30-861C-3966656763DF}
+		{7374DD37-BCC4-4019-9E17-4D2C8D21D019} = {A3BCC9B1-AE35-4F30-861C-3966656763DF}
+		{7BD7C95A-3635-431F-9F19-1E0218D2FBB7} = {A3BCC9B1-AE35-4F30-861C-3966656763DF}
+		{B3E92745-3355-4D18-8067-315718379469} = {A3BCC9B1-AE35-4F30-861C-3966656763DF}
+		{DA5B3A11-1F65-4F06-8702-E6B14E70417C} = {A3BCC9B1-AE35-4F30-861C-3966656763DF}
+		{D298A86F-7094-4097-9B41-CD70C05C2D4B} = {A3BCC9B1-AE35-4F30-861C-3966656763DF}
+		{826D05C8-4E89-4203-9EC5-47CEE281769B} = {A3BCC9B1-AE35-4F30-861C-3966656763DF}
+	EndGlobalSection
+EndGlobal
